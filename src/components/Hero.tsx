@@ -79,7 +79,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"
+            className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-4 mb-12"
           >
             <button
               onClick={scrollToProjects}
@@ -97,6 +97,16 @@ export default function Hero() {
             >
               <Eye size={18} />
               View Resume
+            </a>
+
+            <a
+              href={profile.social.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-4 bg-gray-800/50 hover:bg-gray-800 text-white rounded-full font-semibold border border-gray-700 hover:border-violet-500/50 backdrop-blur-sm transition-all duration-300 flex items-center gap-2"
+            >
+              <Linkedin size={18} />
+              Visit LinkedIn
             </a>
           </motion.div>
 

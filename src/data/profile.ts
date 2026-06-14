@@ -49,7 +49,7 @@ type StrengthItem = {
 export const profile = {
   name: 'Sivanth M',
   tagline: 'Information Science and Engineering Undergraduate',
-  location: 'Mysore, Karnataka, India',
+  location: 'Bengaluru, Karnataka, India',
   email: 'sivanthm3@gmail.com',
   gmailLink:
     'https://mail.google.com/mail/?view=cm&fs=1&to=sivanthm3@gmail.com&su=Hello%20from%20your%20Portfolio',
