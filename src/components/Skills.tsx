@@ -1,9 +1,9 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Code, Globe, Database, Wrench } from 'lucide-react';
+import { Code, Globe, Database, Wrench, Server, Sparkles } from 'lucide-react';
 import { profile } from '../data/profile';
 
-const iconMap = { Code, Globe, Database, Wrench } as Record<string, React.ElementType>;
+const iconMap = { Code, Globe, Database, Wrench, Server, Sparkles } as Record<string, React.ElementType>;
 
 export default function Skills() {
   const ref = useRef(null);
@@ -26,7 +26,7 @@ export default function Skills() {
           <div className="w-24 h-1 bg-gradient-to-r from-violet-500 to-purple-600 mx-auto rounded-full" />
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
           {profile.skills.map((category, categoryIndex) => {
             const Icon = iconMap[category.icon];
             return (

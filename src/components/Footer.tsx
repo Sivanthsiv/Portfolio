@@ -13,7 +13,7 @@ export default function Footer() {
               {profile.name}
             </h3>
             <p className="text-gray-400 text-sm">
-              Building the future, one line of code at a time
+              {profile.footerTagline}
             </p>
           </div>
 

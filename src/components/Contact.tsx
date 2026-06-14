@@ -1,6 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
-import { Mail, MapPin, Send, Github, Linkedin } from 'lucide-react';
+import { Mail, MapPin, Send, Github, Linkedin, Phone, Globe } from 'lucide-react';
 import { profile } from '../data/profile';
 
 // Valid email: has local part, @, domain with dot, proper TLD (2–6 chars)
@@ -115,11 +115,40 @@ export default function Contact() {
 
               <div className="flex items-start gap-4 group">
                 <div className="p-3 bg-violet-500/10 rounded-lg group-hover:bg-violet-500/20 transition-colors">
+                  <Phone size={24} className="text-violet-400" />
+                </div>
+                <div>
+                  <h4 className="text-white font-semibold mb-1">Phone</h4>
+                  <a href={profile.phoneLink} className="text-gray-400 hover:text-violet-400 transition-colors">
+                    {profile.phone}
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4 group">
+                <div className="p-3 bg-violet-500/10 rounded-lg group-hover:bg-violet-500/20 transition-colors">
                   <MapPin size={24} className="text-violet-400" />
                 </div>
                 <div>
                   <h4 className="text-white font-semibold mb-1">Location</h4>
                   <p className="text-gray-400">{profile.location}</p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4 group">
+                <div className="p-3 bg-violet-500/10 rounded-lg group-hover:bg-violet-500/20 transition-colors">
+                  <Globe size={24} className="text-violet-400" />
+                </div>
+                <div>
+                  <h4 className="text-white font-semibold mb-1">Portfolio</h4>
+                  <a
+                    href={profile.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-400 hover:text-violet-400 transition-colors break-all"
+                  >
+                    {profile.website.replace(/^https?:\/\//, '')}
+                  </a>
                 </div>
               </div>
             </div>

@@ -54,9 +54,26 @@ export default function Hero() {
             transition={{ delay: 0.3, duration: 0.8 }}
             className="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto mb-8 leading-relaxed"
           >
-            Passionate developer focused on building scalable and user-friendly applications
-            with modern technologies and best practices.
+            {profile.heroBlurb}
           </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.4, duration: 0.8 }}
+            className="flex flex-wrap items-center justify-center gap-3 mb-10 text-sm"
+          >
+            <span className="px-4 py-2 bg-gray-800/60 border border-gray-700 rounded-full text-gray-300">
+              {profile.location}
+            </span>
+            <a
+              href={profile.phoneLink}
+              aria-label="Call Sivanth"
+              className="px-4 py-2 bg-gray-800/60 border border-gray-700 rounded-full text-gray-300 hover:text-white hover:border-violet-500/50 transition-colors"
+            >
+              {profile.phone}
+            </a>
+          </motion.div>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
